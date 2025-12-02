@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☀️ Простая Погода</title>
+    <style>
+        /* Базовые стили */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #e0f7fa; /* Светло-голубой фон */
+            color: #263238;
+        }
+
+        .weather-card {
+            background: linear-gradient(135deg, #00BCD4, #4DD0E1); /* Градиентный фон */
+            color: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            width: 300px;
+            text-align: center;
+        }
+
+        .city-name {
+            font-size: 2.2em;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .date-info {
+            font-size: 0.9em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .icon-and-temp {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .weather-icon {
+            font-size: 4em; /* Размер иконки */
+            margin-right: 15px;
+        }
+
+        .temperature {
+            font-size: 4.5em;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .description {
+            font-size: 1.4em;
+            margin-bottom: 30px;
+            text-transform: capitalize;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            text-align: left;
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+            padding-top: 15px;
+            font-size: 0.95em;
+        }
+
+        .detail-item strong {
+            display: block;
+            font-weight: 400;
+            opacity: 0.8;
+            margin-bottom: 3px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="weather-card">
+    <div class="city-name">Москва</div>
+    <div class="date-info">Вторник, 25 Мая</div>
+
+    <div class="icon-and-temp">
+        <span class="weather-icon">☀️</span> <span class="temperature">+18</span>
+        <span style="font-size: 1.5em;">°C</span>
+    </div>
+    
+    <div class="description">
+        Ясно и солнечно
+    </div>
+
+    <div class="details-grid">
+        <div class="detail-item">
+            <strong>Ощущается как</strong>
+            +16°C
+        </div>
+        <div class="detail-item">
+            <strong>Влажность</strong>
+            65%
+        </div>
+        <div class="detail-item">
+            <strong>Ветер</strong>
+            5 м/с
+        </div>
+        <div class="detail-item">
+            <strong>Давление</strong>
+            750 мм
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
